@@ -1,0 +1,68 @@
+  .carousel-item{
+    position: relative;
+  }
+  .carousel-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color:black;
+    text-align: center;
+    padding: 15px 20px;
+    font-size : 30px;
+  }
+  .cards{
+    position: relative;
+
+  }
+  .heart-icon{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 50px;
+    cursor: pointer;
+  }
+  
+
+  .card-img-overlay {
+    position: absolute;
+    top: 35%;
+    left: 10%;
+  }
+
+  .card {
+  transition: 0.3s ease;
+  position: relative;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card img {
+  transition: 0.4s ease;
+}
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.heart-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+    color: red;
+    cursor: pointer;
+    z-index: 10;
+}
+.nav-item{
+    transition: 0.1s ease;
+  position: relative;
+
+}
+.nav-item:hover{
+    transform: scale(1.1);
+
+}
+
+
+  

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Form</title>
+
+<!-- bootstrap cdn -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.login-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+  width: 320px;
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  animation: fadeIn 1s ease-out;
+  border: 2px solid rgba(211, 210, 210, 0.3);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: 0 0 2px #3b3535;
+}
+
+
+.input-box {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-box label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #2a2a2a;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+
+.input-box input:focus {
+  box-shadow: 0 0 10px #999b9b;
+  border: 2px solid #656565;
+}
+
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #131313;
+  background: linear-gradient(to right, #4f9aef, #4f9aef);
+  color: #f7f7f7;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 12px #ffffff;
+}
+
+
+.message {
+  margin-top: 15px;
+  font-weight: bold;
+  opacity: 0;
+  transition: 0.5s ease;
+}
+
+.success {
+  color: #057e41;
+  opacity: 1;
+  text-shadow: 0 0 5px #00ff7f;
+}
+
+.error {
+  color: #d42424;
+  opacity: 1;
+  text-shadow: 0 0 5px #ff4b4b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+  <h2>Login</h2>
+
+  <div class="input-box">
+    <label>Username</label>
+    <input type="text" id="username" placeholder="Enter Username">
+  </div>
+
+  <div class="input-box">
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter Password">
+  </div>
+
+  <button class="btn" onclick="validateLogin()">Login</button>
+
+  <p id="message" class="message"></p>
+</div>
+
+<script>
+function validateLogin() {
+  let username = document.getElementById("username").value;
+  let password = document.getElementById("password").value;
+  let message = document.getElementById("message");
+
+  if (username === "admin","tejas","sam" && password === "123") {
+    message.innerHTML = "✅ Login Successful!";
+    message.className = "message success";
+    window.location.href="index.html";
+    
+    
+  } else {
+    message.innerHTML = "❌ Invalid Username or Password!";
+    message.className = "message error";
+  }
+}
+</script>
+
+</body>
+</html>
